@@ -14,7 +14,6 @@ const BookCard:React.FC<Books> =({image,title, description, page,className})=> {
             <p>{description}</p>
             <p>{page}</p>
           </div>
-
         </div>
      );
 }
